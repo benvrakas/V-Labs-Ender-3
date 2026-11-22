@@ -1,0 +1,134 @@
+{
+    "bed_mesh_max": "210,225",
+    "bed_mesh_min": "5,10",
+    "before_layer_change_gcode": "",
+    "default_filament_profile": [],
+    "default_print_profile": "",
+    "deretraction_speed": [
+        "0"
+    ],
+    "emit_machine_limits_to_gcode": "0",
+    "extruder_clearance_height_to_lid": "120",
+    "extruder_clearance_height_to_rod": "40",
+    "extruder_clearance_radius": "40",
+    "extruder_colour": [
+        ""
+    ],
+    "fan_speedup_time": "1",
+    "from": "User",
+    "host_type": "duet",
+    "inherits": "MyRRF 0.4 nozzle",
+    "is_custom_defined": "1",
+    "layer_change_gcode": "",
+    "machine_end_gcode": "G91  ; Relative move\nG1 Z5 F3000   ; +Z\nG90   ; Absolute\nG1 Y235 X0   ;  To Rear\nM84     ; disable motors\nM104 S0\nM140 S0    ; And heaters\n",
+    "machine_max_acceleration_e": [
+        "10000",
+        "5000"
+    ],
+    "machine_max_acceleration_extruding": [
+        "10000",
+        "1250"
+    ],
+    "machine_max_acceleration_retracting": [
+        "10000",
+        "1250"
+    ],
+    "machine_max_acceleration_travel": [
+        "1500",
+        "1250"
+    ],
+    "machine_max_acceleration_x": [
+        "10000",
+        "1000"
+    ],
+    "machine_max_acceleration_y": [
+        "10000",
+        "1000"
+    ],
+    "machine_max_acceleration_z": [
+        "10000",
+        "200"
+    ],
+    "machine_max_jerk_e": [
+        "10000",
+        "2.5"
+    ],
+    "machine_max_jerk_x": [
+        "10000",
+        "10"
+    ],
+    "machine_max_jerk_y": [
+        "10000",
+        "10"
+    ],
+    "machine_max_jerk_z": [
+        "10000",
+        "0.4"
+    ],
+    "machine_max_speed_e": [
+        "10000",
+        "120"
+    ],
+    "machine_max_speed_x": [
+        "10000",
+        "200"
+    ],
+    "machine_max_speed_y": [
+        "10000",
+        "200"
+    ],
+    "machine_max_speed_z": [
+        "10000",
+        "12"
+    ],
+    "machine_pause_gcode": "",
+    "machine_start_gcode": "M190 S[bed_temperature] ; set bed temp and wait\nM104 S[temperature] ; set extruder temp and don't wait\nM116 ; wait for all heaters\n\nM204 P3000 T3000 ; set travel and print acceleration\nG1 F30000 ; set feedrate\n\nG28 ; home all axes\nM557 X{adaptive_bed_mesh_min[0]}:{adaptive_bed_mesh_max[0]} Y{adaptive_bed_mesh_min[1]}:{adaptive_bed_mesh_max[1]} P{bed_mesh_probe_count[0]}:{bed_mesh_probe_count[1]}  \nG29 ; run mesh bed leveling for big prints\nG29 S1 ; enable heightmap\n\nG92 E0 ; reset extruder position\nG1 X175 Y0 F30000 ; Move to start of purge\nG1 Z0.2 ; Lower Nozzle\nG1 E10 F150\nG1 X140 E20 F600 ; Move to end of purge\nG1 Z3 ; Raise Nozzle\nG92 E0 ; reset extruder position\n\nM204 P3000 T3000 ; set travel and print acceleration\nG1 F30000 ; set feedrate\n",
+    "max_layer_height": [
+        "0.3"
+    ],
+    "min_layer_height": [
+        "0"
+    ],
+    "name": "V-Labs E3",
+    "printable_area": [
+        "0x0",
+        "230x0",
+        "230x235",
+        "0x235"
+    ],
+    "printer_model": "",
+    "printer_settings_id": "V-Labs E3",
+    "printer_variant": "",
+    "retract_before_wipe": [
+        "0%"
+    ],
+    "retract_length_toolchange": [
+        "10"
+    ],
+    "retract_when_changing_layer": [
+        "0"
+    ],
+    "retraction_length": [
+        "1"
+    ],
+    "retraction_minimum_travel": [
+        "3"
+    ],
+    "retraction_speed": [
+        "40"
+    ],
+    "single_extruder_multi_material": "0",
+    "thumbnails": "200x200/QOI",
+    "thumbnails_format": "QOI",
+    "use_relative_e_distances": "0",
+    "version": "1.6.0.0",
+    "wipe": [
+        "0"
+    ],
+    "z_hop": [
+        "0.5"
+    ],
+    "z_hop_types": [
+        "Slope Lift"
+    ]
+}
