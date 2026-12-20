@@ -14,6 +14,7 @@ More videos and pictures: <https://imgur.com/gallery/v-labs-ender-3-tfMTCNd>
 - **Electronics**: Fly E3 Pro V3 (outdated) or Fly E3 Ultra board running RepRapFirmware with WiFi. Faster, quieter, configured from the browser.
 - **Cable management**: cable chains on X, Y and Z, plus a board enclosure and cable trays.
 - **Filament runout sensor**.
+- **Nozzle**: Polisi3D hardened steel V6 nozzles.
 
 ## Repository layout
 
@@ -37,6 +38,9 @@ More videos and pictures: <https://imgur.com/gallery/v-labs-ender-3-tfMTCNd>
 - 3D Touch / BLTouch **or** Voron-style TL-Q5MC2-Z inductive probe
 - 5015 fan
 - Short PTFE tube, 50–55 mm
+
+**Hotend**
+- Polisi3D hardened steel V6 nozzle
 
 **Bed**
 - 1× M4×25–26 mm flat head cap screw (shorter than usual, for chain clearance)
