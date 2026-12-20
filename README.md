@@ -34,10 +34,10 @@ More videos and pictures: <https://imgur.com/gallery/v-labs-ender-3-tfMTCNd>
 - 17× M3 heat-set inserts (4 of them 5 mm long or shorter)
 - 7× M3×8, 3× M3×12, 1× M3×16, 2× M3×20, 2× M3×25 socket head cap screws
 - Dual-drive extruder
-- Improved heat break
+- Bi-metal heat break (M6 × 5.5 mm top, M7 × 20 mm copper section, 27 mm overall), used with the stock Ender 3 heatsink and heater block
 - 3D Touch / BLTouch **or** Voron-style TL-Q5MC2-Z inductive probe
 - 5015 fan
-- Short PTFE tube, 50–55 mm
+- PTFE tube, about 50 mm
 
 **Hotend**
 - Polisi3D hardened steel V6 nozzle
